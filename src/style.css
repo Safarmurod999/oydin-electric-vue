@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@layer base {
+  @font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url("/fonts/Inter-Light.ttf");
+  }
+  @font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/fonts/Inter-Regular.ttf");
+  }
+
+  @font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("/fonts/Inter-Medium.ttf");
+  }
+
+  @font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("/fonts/Inter-SemiBold.ttf");
+  }
+
+  @font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("/fonts/Inter-Bold.ttf");
+  }
+
+  @font-face {
+    font-family: "Dacia Block";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/fonts/Dacia Block.otf");
+  }
+
+  @font-face {
+    font-family: "Dacia Block";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("/fonts/Dacia Block Bold.otf");
+  }
+
+  @font-face {
+    font-family: "Readex Pro";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/fonts/ReadexPro-Regular.ttf");
+  }
+
+  @font-face {
+    font-family: "Readex Pro";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("/fonts/ReadexPro-SemiBold.ttf");
+  }
+}
+
+@theme  {
+  --color-white: #fafafa;
+  --color-black: #01040e;
+  --color-gray: #f1f1f1;
+  --color-dark-gray: #66708d;
+  --color-blue: #0236e5;
+  --color-yellow: #ffc900;
+  --color-card-bg: #ebebeb;
+  --color-footer: #11141c;
+  --color-footer-card: #171b24;
+  --color-light-gray: rgb(206, 208, 217);
+  --color-blur: rgba(85, 84, 94, 0.3);
+
+  --font-inter: [ "Inter", "sans-serif"];
+  --font-dacia: [ "Dacia Block", "sans-serif"];
+  --font-readex: [ "Readex Pro", "sans-serif"];
+
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-2xl: 1280px;
+  --container-3xl: 1710px;
+
+  --spacing-nav-mobile: calc(100% - 30px);
+  --spacing-col-3: calc(100% / 3 - 10px);
+  --spacing-brand-width: calc(50% - 8px);
+  --spacing-card-3xl: calc(100% / 4 - 22.5px);
+  --spacing-card-2xl: calc(100% / 3 - 20px);
+  --spacing-card-xl: calc(50% - 5px);
+
+  --breakpoint-xxs: 335px;
+  --breakpoint-mini: 400px;
+  --breakpoint-xs: 480px;
+  --breakpoint-slider: 540px;
+  --breakpoint-inner: 1280px;
+  --breakpoint-3xl: 1710px;
+
+  --bg-footer-bottom: url("@/assets/images/footer-bottom.png");
+}
+.swiper-button-prev,
+.swiper-button-next {
+  display: none !important;
+}
+.bookmark::-webkit-scrollbar,
+.cart::-webkit-scrollbar,
+.cart-list::-webkit-scrollbar,
+.aside::-webkit-scrollbar {
+  display: none !important;
+}
+.cart-select {
+  position: relative;
+  appearance: none;
+  background: url("data:image/svg+xml,%3Csvg%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M5%208.5L12%2015.5L19%208.5%22%20stroke%3D%22%2366708D%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E")
+    no-repeat right 40px center;
+  background-size: 20px;
+}
+.cart-select::-ms-expand {
+  display: none;
+  border-radius: 0;
+}
+
+.inner-border {
+  border-bottom: 1px solid;
+  border-image: url("@/assets/images/border.png") 50 round;
+}
+.inner-border:last-child {
+  border-bottom: none;
+}
