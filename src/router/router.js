@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from "vue-router";
 import Home from "../pages/Home/Home.vue";
+import ProductInner from "../pages/ProductInner/ProductInner.vue";
 
 export const routesArr = [
   {
@@ -8,12 +9,12 @@ export const routesArr = [
     component: Home,
     name: "Home",
   },
-//   {
-//     id: 1,
-//     path: "/catalog/:id",
-//     component: ProductInner,
-//     name: "catalog",
-//   },
+  {
+    id: 1,
+    path: "/catalog/:id",
+    component: ProductInner,
+    name: "Catalog",
+  },
 //   {
 //     id: 2,
 //     path: "/news",

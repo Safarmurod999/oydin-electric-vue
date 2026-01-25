@@ -83,12 +83,12 @@
   --color-card-bg: #ebebeb;
   --color-footer: #11141c;
   --color-footer-card: #171b24;
-  --color-light-gray: rgb(206, 208, 217);
+  --color-light-gray: rgb(102, 112, 141);
   --color-blur: rgba(85, 84, 94, 0.3);
 
-  --font-inter: [ "Inter", "sans-serif"];
-  --font-dacia: [ "Dacia Block", "sans-serif"];
-  --font-readex: [ "Readex Pro", "sans-serif"];
+  --font-inter: "Inter", "sans-serif";
+  --font-dacia: "Dacia Block", "sans-serif";
+  --font-readex: "Readex Pro", "sans-serif";
 
   --container-sm: 640px;
   --container-md: 768px;
@@ -140,4 +140,7 @@
 }
 .inner-border:last-child {
   border-bottom: none;
+}
+button{
+  cursor: pointer;
 }

@@ -31,7 +31,7 @@ export function useFetchMultipleAPIs(urls) {
       fetchAPIs();
     },
     { deep: true }
-  );
+  );  
 
   return { data, loading, error };
 }

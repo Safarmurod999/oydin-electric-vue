@@ -111,5 +111,20 @@ export const cartStore = defineStore("cart", {
         this.loading = false
       }
     },
+    async addData({ apiEndpoint, newData }) {
+      this.loading = true
+      this.error = null
+      try {
+        const response = await axios.post(
+          `${BASE_URL}${apiEndpoint}`,
+          newData
+        );
+        this.status = response.status;
+      } catch (err) {
+        this.error = err.response ? err.response.data : err;
+      } finally {
+        this.loading = false;
+      }
+    },
   },
 });

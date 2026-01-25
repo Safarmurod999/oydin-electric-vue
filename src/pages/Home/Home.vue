@@ -11,6 +11,7 @@ import { cartStore } from "../../store/cart";
 import { filterHandler } from "../../utils/filter";
 import Bookmarks from "../../components/Bookmarks/Bookmarks.vue";
 import Pagination from "../../components/Pagination/Pagination.vue";
+import ShoppingCart from "../../components/ShoppingCart/ShoppingCart.vue";
 
 const route = useRoute();
 const router = useRouter();
@@ -244,5 +245,6 @@ const filterArray = computed(() => filterHandler(products.value, store.filter));
       </div>
     </Container>
     <Bookmarks />
+    <ShoppingCart/>
   </section>
 </template>

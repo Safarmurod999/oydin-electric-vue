@@ -138,7 +138,10 @@ const store = cartStore();
         <button
           aria-label="all-btn"
           class="relative flex items-center justify-center gap-2.5 grow py-[15px] -mx-1 bg-blue group-hover:bg-yellow cursor-pointer"
-        >
+          @click="()=>{
+            store.setIsModalOpen(true);
+          }"
+          >
           <svg
             width="24"
             height="24"
